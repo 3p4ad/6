@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>صيدلية سروران | Saruran Pharmacy</title>
+
+<link rel="stylesheet" href="styel.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="loader">
+<div class="spinner"></div>
+</div>
+
+<button id="themeToggle" class="theme-btn">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-prescription-bottle-medical"></i>
+<span>صيدلية سروران</span>
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">الرئيسية</a></li>
+<li><a href="#about">من نحن</a></li>
+<li><a href="#doctors">الأطباء</a></li>
+<li><a href="#medicines">الأدوية</a></li>
+<li><a href="#hours">الدوام</a></li>
+<li><a href="#contact">التواصل</a></li>
+</ul>
+
+<div class="lang-switcher">
+
+<button onclick="setLang('ar')">AR</button>
+
+<button onclick="setLang('ku')">KU</button>
+
+<button onclick="setLang('en')">EN</button>
+
+</div>
+
+</nav>
+
+</header>
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h1 data-ar="صيدلية سروران"
+data-ku="دەرمانخانەی سەرووران"
+data-en="Saruran Pharmacy">
+
+صيدلية سروران
+
+</h1>
+
+<p
+data-ar="نوفر أفضل الأدوية والخدمات الصحية في أربيل"
+data-ku="باشترین دەرمان و خزمەتگوزاری تەندروستی دابین دەکەین"
+data-en="Providing the best medicines and healthcare services">
+
+نوفر أفضل الأدوية والخدمات الصحية في أربيل
+
+</p>
+
+<a href="#contact" class="hero-btn"
+data-ar="تواصل معنا"
+data-ku="پەیوەندیمان پێوە بکە"
+data-en="Contact Us">
+
+تواصل معنا
+
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<img
+src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=900&q=80"
+alt="Pharmacy">
+
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<div class="section-title">
+
+<h2
+data-ar="من نحن"
+data-ku="دەربارەی ئێمە"
+data-en="About Us">
+
+من نحن
+
+</h2>
+
+</div>
+
+<div class="about-grid">
+
+<div class="about-card">
+<i class="fa-solid fa-truck-medical"></i>
+<h3>توصيل سريع</h3>
+<p>خدمة توصيل الأدوية لجميع مناطق أربيل.</p>
+</div>
+
+<div class="about-card">
+<i class="fa-solid fa-user-doctor"></i>
+<h3>استشارات طبية</h3>
+<p>أطباء مختصون متواجدون يومياً.</p>
+</div>
+
+<div class="about-card">
+<i class="fa-solid fa-capsules"></i>
+<h3>أدوية أصلية</h3>
+<p>جميع الأدوية من شركات موثوقة.</p>
+</div>
+
+<div class="about-card">
+<i class="fa-solid fa-heart-pulse"></i>
+<h3>رعاية صحية</h3>
+<p>خدمة عالية الجودة واهتمام بالمرضى.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="doctors" class="doctors">
+
+<div class="section-title">
+<h2>الأطباء</h2>
+</div>
+
+<div class="doctor-grid">
+
+<div class="doctor-card">
+
+<img
+src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=80"
+alt="Doctor">
+
+<h3>د. أحمد كريم</h3>
+<p>اختصاص باطنية</p>
+
+</div>
+
+<div class="doctor-card">
+
+<img
+src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&q=80"
+alt="Doctor">
+
+<h3>د. سارة محمد</h3>
+<p>اختصاص أطفال</p>
+
+</div>
+
+<div class="doctor-card">
+
+<img
+src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&q=80"
+alt="Doctor">
+
+<h3>د. ريبوار حسن</h3>
+<p>اختصاص قلبية</p>
+
+</div>
+
+<div class="doctor-card">
+
+<img
+src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600&q=80"
+alt="Doctor">
+
+<h3>د. لانا علي</h3>
+<p>اختصاص جلدية</p>
+
+</div>
+
+</div>
+
+</section>
+<section id="medicines" class="medicines">
+
+<div class="section-title">
+<h2>الأدوية المتوفرة</h2>
+</div>
+
+<div class="medicine-grid">
+
+<div class="medicine-card">
+<img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=500&q=80">
+<h3>Paracetamol</h3>
+<p>مسكن وخافض حرارة</p>
+</div>
+
+<div class="medicine-card">
+<img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=500&q=80">
+<h3>Amoxicillin</h3>
+<p>مضاد حيوي</p>
+</div>
+
+<div class="medicine-card">
+<img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=500&q=80">
+<h3>Vitamin D3</h3>
+<p>فيتامين د</p>
+</div>
+
+<div class="medicine-card">
+<img src="https://images.unsplash.com/photo-1573883431205-98b5f10aaedb?w=500&q=80">
+<h3>Insulin</h3>
+<p>أدوية السكري</p>
+</div>
+
+<div class="medicine-card">
+<img src="https://images.unsplash.com/photo-1584017911766-d451b3d0e843?w=500&q=80">
+<h3>Omega 3</h3>
+<p>مكمل غذائي</p>
+</div>
+
+<div class="medicine-card">
+<img src="https://images.unsplash.com/photo-1628771065518-0d82f1938462?w=500&q=80">
+<h3>Blood Pressure</h3>
+<p>أدوية الضغط</p>
+</div>
+
+<div class="medicine-card">
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=500&q=80">
+<h3>Children Care</h3>
+<p>أدوية الأطفال</p>
+</div>
+
+<div class="medicine-card">
+<img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=500&q=80">
+<h3>Skin Care</h3>
+<p>مستحضرات جلدية</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="hours" class="hours">
+
+<div class="section-title">
+<h2>أوقات الدوام</h2>
+</div>
+
+<div class="hours-box">
+
+<div class="hour-item">
+<span>السبت</span>
+<span>08:00 - 23:00</span>
+</div>
+
+<div class="hour-item">
+<span>الأحد</span>
+<span>08:00 - 23:00</span>
+</div>
+
+<div class="hour-item">
+<span>الإثنين</span>
+<span>08:00 - 23:00</span>
+</div>
+
+<div class="hour-item">
+<span>الثلاثاء</span>
+<span>08:00 - 23:00</span>
+</div>
+
+<div class="hour-item">
+<span>الأربعاء</span>
+<span>08:00 - 23:00</span>
+</div>
+
+<div class="hour-item">
+<span>الخميس</span>
+<span>08:00 - 23:00</span>
+</div>
+
+<div class="hour-item">
+<span>الجمعة</span>
+<span>عطلة رسمية</span>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="section-title">
+<h2>معلومات التواصل</h2>
+</div>
+
+<div class="contact-container">
+
+<div class="contact-info">
+
+<h3>صيدلية سروران</h3>
+
+<p>
+<i class="fa-solid fa-location-dot"></i>
+أربيل - شارع زانكو
+</p>
+
+<p>
+<i class="fa-solid fa-phone"></i>
+0750 123 4567
+</p>
+
+<p>
+<i class="fa-solid fa-envelope"></i>
+info@saruranpharmacy.com
+</p>
+
+<p>
+<i class="fa-brands fa-whatsapp"></i>
+واتساب متاح 24 ساعة
+</p>
+
+</div>
+
+<div class="map-box">
+
+<iframe
+src="https://maps.google.com/maps?q=Erbil%20Zanko&t=&z=13&ie=UTF8&iwloc=&output=embed"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>صيدلية سروران</h3>
+
+<p>
+© 2026 جميع الحقوق محفوظة
+</p>
+
+</footer>
+
+<button id="scrollTop">
+<i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="scrpet.js"></script>
+
+</body>
+</html>
